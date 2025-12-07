@@ -1,0 +1,14 @@
+  177  mkdir przykładowe_dane.txt
+  178  cd przykładowe_dane.txt
+  179  echo -e "Kurs Bioinfomratyka\nAnaliza danych\nProgramowanie w Pythonie\nWykorzystanie narzędzi\nZastoswanie w biologii\n" > przykładowe_dane.txt
+  180  cat 
+  181  cat przykładowe_dane.txt
+  182  cut -f 1-3
+  183  cut -f 1-3 przykładowe_dane.txt
+  184  cut -d',' -f 1-3 przykładowe_dane.txt
+  185  cut -d',' -f 1-3
+  186  cut -f 1-3
+  187  head -n 3 przykładowe_dane.txt
+  188  tail -n 2 przykładowe_dane.txt
+  189  tail -n 3 przykładowe_dane.txt
+  190  wc przykładowe_dane.txt
